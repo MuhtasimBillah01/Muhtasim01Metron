@@ -1,0 +1,40 @@
+# Default Fallback Configuration for Real-time Data Ingestion
+# This is used if Redis Hot-Config is unreachable.
+
+exchanges:
+  binance:
+    enabled: true
+    base_url_ws: "wss://stream.binance.com:9443/ws"
+    reconnect_interval_sec: 5
+    max_retries: 5
+    active_pairs:
+      - "BTCUSDT"
+      - "ETHUSDT"
+
+  oanda:
+    enabled: true
+    base_url_stream: "https://stream-fxpractice.oanda.com/v3"
+    reconnect_interval_sec: 5
+    max_retries: 5
+    active_pairs:
+      - "EUR_USD"
+      - "GBP_USD"
+
+  mt5:
+    enabled: true
+    host: "localhost"
+    port: 9000
+    reconnect_interval_sec: 5
+    max_retries: 5
+    active_pairs:
+      - "XAUUSD"
+
+processor:
+  batch_size: 500
+  batch_timeout_ms: 100
+  max_memory_mb: 200
+
+circuit_breaker:
+  failure_threshold: 5
+  recovery_timeout_sec: 15
+  half_open_retries: 2

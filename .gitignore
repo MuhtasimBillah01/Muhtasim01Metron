@@ -1,0 +1,43 @@
+# Virtual Environments
+venv/
+
+backend/venv/
+Scripts/
+
+# Databases and Secrets
+*.db
+*.sqlite3
+.env
+.env.*
+secrets.json
+algotrader.db
+
+# Node
+node_modules/
+frontend/node_modules/
+dist/
+build/
+.npm
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log

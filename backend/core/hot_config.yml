@@ -1,0 +1,44 @@
+# ---------------------------------------------------------
+# Dynamic Configuration for ML Data Pipeline
+# ---------------------------------------------------------
+# Changes to this file are detected in real-time (Hot Reload)
+
+ingestion:
+  crypto:
+    binance:
+      enabled: true
+      symbols:
+        - "BTCUSDT"
+        - "ETHUSDT"
+      features:
+        ohlcv: true
+        orderbook: true
+        ticks: true
+        liquidations: false
+  
+  forex:
+    oanda:
+      enabled: true
+      symbols:
+        - "EUR_USD"
+        - "GBP_USD"
+      primary: true
+    mt5:
+      enabled: true
+      symbols:
+        - "EURUSD"
+        - "GBPUSD"
+      fallback: true
+
+broker:
+  redis:
+    host: "localhost"
+    port: 6379
+    channel_prefix: "live_signals"
+  
+  kafka:
+    bootstrap_servers: "localhost:9092"
+    topics:
+      ohlcv: "raw_ohlcv_topic"
+      orderbook: "raw_orderbook_topic"
+      ticks: "raw_ticks_topic"

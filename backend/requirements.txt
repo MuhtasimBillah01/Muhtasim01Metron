@@ -1,0 +1,45 @@
+# High-Performance Asynchronous Loop (Linux only, Windows will fallback to asyncio)
+uvloop==0.19.0; sys_platform != 'win32'
+
+# WebSockets and Networking
+websockets==12.0
+pyzmq==25.1.2
+
+# Hybrid Message Broker
+confluent-kafka==2.3.0
+redis==5.0.1
+
+# Databases
+clickhouse-connect==0.6.22
+asyncpg==0.29.0
+SQLAlchemy==2.0.25
+alembic==1.13.1
+sqlmodel==0.0.14
+psycopg2-binary==2.9.9
+
+# Data Validation & Processing
+pydantic==2.5.3
+pydantic-settings==2.1.0
+polars==0.20.7
+pandas==2.2.0
+numpy==1.26.3
+numba==0.59.0
+msgpack==1.0.8
+
+# Configuration
+pyyaml==6.0.1
+python-dotenv==1.0.0
+
+# HTTP Clients & APIs
+aiohttp==3.9.3
+orjson==3.9.15
+requests==2.31.0
+
+# Trading APIs
+ccxt==4.2.14
+MetaTrader5>=5.0.45; sys_platform == 'win32'
+
+# Web Framework & Auth
+fastapi==0.109.0
+uvicorn==0.27.0
+PyJWT==2.8.0
